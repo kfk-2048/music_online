@@ -1,0 +1,77 @@
+BODY { background:#dee1e9;font-size:13px; margin:0;}
+#mainF {margin:auto;}
+IMG {border:0px;vertical-align:text-bottom;}
+#isonline {font-weight:bold; color:#FFF;}
+#main{width:100%;}
+#online{width:100%;height:420px;}
+#content{height:480px;margin-left:0px;padding:5px 3px 3px 5px;overflow-y:auto;}
+#user_online{height:480px;margin:0px;overflow-y:auto;line-height:150%;padding:3px;}
+#user_online li{list-style-position: inside;list-style-image:url(../img/user.gif);color:gray;}
+#user_box{width:auto; padding: 10px;background:#f7f7f7;position:absolute;}
+#user_box a{ color:#a2a1a4;}
+#div1 {padding:5px;line-height:150%;}
+.fcolor {height:20px;font-size:smaller;}
+#stip {position:absolute;display:none;}
+#editor_face_menu {position:absolute; display:none;width:120px;height:70px;line-height:100%;}
+#editor_color_menu {position:absolute;display:none;width:210px;height:60px;line-height:150%;padding:3px;}
+#container {margin: 0 auto;width:100%;text-align:left;padding:0px;}
+#left {float:left;width:88%;}
+#right {float:right;width:10%;padding-left:5px;}
+.xiao{color:#808080; font-size:9px;font-family:"微软雅黑";}
+.nr{line-height:150%;padding:3px; font-family:"微软雅黑"; font-size:14px;}
+
+
+
+input[type=username], input[type=text]{font-family: inherit;font-size: inherit;}
+input[type=username], input[type=text]{
+font-size:13px;
+margin:0 0 5px;
+padding:5px;
+}
+input[type=text],input[type=username]{
+  display: inline-block;
+  line-height: 13px;
+  background: #fff;
+  border: 1px solid #d9d9d9;
+  border-top: 1px solid #c0c0c0;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  -webkit-border-radius: 1px;
+  -moz-border-radius: 1px;
+  border-radius: 1px;
+  }
+input[type=text]:hover,input[type=username]:hover{
+  border: 1px solid #b9b9b9;
+  border-top: 1px solid #a0a0a0;
+  -webkit-box-shadow: inset 0 1px 2px rgba(0,0,0,0.1);
+  -moz-box-shadow: inset 0 1px 2px rgba(0,0,0,0.1);
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.1);
+  }
+input[type=text]:focus,input[type=username]:focus{
+  outline: none;
+  border: 1px solid #4d90fe;
+  -webkit-box-shadow: inset 0 1px 2px rgba(0,0,0,0.3);
+  -moz-box-shadow: inset 0 1px 2px rgba(0,0,0,0.3);
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.3);
+  }
+input[type=text][disabled=disabled],input[type=username][disabled=disabled] {
+  border: 1px solid #e5e5e5;
+  background: #f1f1f1;
+  }
+#send,#login{
+	-moz-border-radius:4px;
+	-webkit-border-radius:4px;
+	background:#39d url('../img/bg-btn-blue.png') repeat-x scroll 0 0;
+	border:1px solid #39D;
+	color:#fff;
+	text-shadow:0 -1px 0 #39d;
+	padding:4px 10px 5px;
+	font-size:12px;
+	margin:0 5px 0 0;
+	font-weight:bold;
+}
+#send:hover, #send:focus,#login:hover,#login:focus {
+	background-position:0 -5px;
+	cursor:pointer;
+}
