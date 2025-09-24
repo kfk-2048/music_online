@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>小眾音樂online</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0, user-scalable=no">
+<link rel="stylesheet" type="text/css" href="css/style.css">
+<link rel="stylesheet" type="text/css" href="css/main.css">
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script src="js/app.js"></script>
+<script type="text/javascript" src="inc/js.js"></script>
+<script type="text/javascript" src="inc/chat.js"></script>
+</head>
+<body>
+
+<div class='jAudio--player'>
+
+<audio></audio>
+
+<div class='jAudio--ui'>
+
+  <div class='jAudio--thumb'><div class="st-overlay"></div></div>
+
+  <div class='jAudio--status-bar'>
+
+	<div class='jAudio--details'></div>
+	<div class='jAudio--volume-bar'></div>
+	<div class='jAudio--time'>
+	<span class='jAudio--time-elapsed'>00:00</span>
+	  <span class='jAudio--time-total'>00:00</span>
+	</div>
+	<div class='jAudio--progress-bar'>
+	  <div class='jAudio--progress-bar-wrapper'>
+		<div class='jAudio--progress-bar-played'>
+		  <span class='jAudio--progress-bar-pointer'></span>
+		</div>
+	  </div>
+	</div>
+
+  </div>
+
+</div>
+
+<div class='jAudio--playlist'>
+</div>
+
+<div class='jAudio--controls'>
+  <ul>
+	<li><button class='btn' data-action='prev' id='btn-prev'><span></span></button></li>
+	<li><button class='btn' data-action='play' id='btn-play'><span></span></button></li>
+	<li><button class='btn' data-action='next' id='btn-next'><span></span></button></li>
+  </ul>
+</div>
+
+</div>
+
+<script src='js/jaudio.js'></script>
+<script src="list0.js"charset="gb2312"></script>
+
+<div id="container">
+    <div style=" clear:both; float:none; height:20px;"></div>
+    <div class="message"><marquee direction="left" onMouseOut="this.start()" onMouseOver="this.stop()"><div id="user_online"></div></marquee></div>
+	<div id="left"><div id="content"></div></div>
+    
+</div>
+
+<div id="stip">
+<table border="0" cellpadding="0" cellspacing="0">
+	<tr><td background="img/tip.gif" width="12" height="27"></td>
+		<td bgcolor="#ffff00" style="vertical-align:top;font-size:12px;"><div id="tit" style="margin-top:6px;"></div></td><td width="6" bgcolor="#ffff00"></td></tr>
+</table>
+</div>
+
+<div class="key">
+		<div class="lefti">
+        <div id="editor_color_menu"></div>
+<div id="editor_face_menu"></div>
+        	<span style="float:left;">@</span><input name="stowho" type="text" readonly style="color:#F00; float:left; width:60px;" value="所有人" />
+            <input type ="hidden" name ="sfcolor" />
+        	<a href="#" onclick="showMenu(0,this);"><img id="talkcolor" src="img/color.gif"/></a>
+        	<input type ="hidden" name ="slist" />
+        <a href="#" onclick="showMenu(1,this);"><img id="talkface" src="img/face.gif"/></a>
+        
+        <span id="isonline"></span>
+        <span id="span1"></span><span id="span2"></span>
+        </div>
+        
+        <div class="iocnBox">X</div>
+        <span id="usersinfo"> <input type ="text" id="username" name="username" class="van-field__control" value="输入昵称..."  onFocus="if (value =='输入昵称...'){value =''}" onBlur="if (value ==''){value='输入昵称...'}" /> <input id="login" type="button" value="登 录" onclick="login();" /></span> 
+        <div class="empty">清空</div>
+        <!--<input name="smess" type="text"  class="van-field__control" placeholder="在此输入..."/>-->
+        <textarea name="smess" type="text"  class="van-field__control" rows="3" maxlength="1024"></textarea>
+        <div class="buts" id="send" type="button" onclick="sendMessage(this);" />Enter/发送</div>
+</div>
+</body>
+</html>

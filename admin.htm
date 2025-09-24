@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>管理员登录</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<script type="text/javascript" src="js/jquery.min.js"></script>
+<script type="text/javascript" src="inc/js.js"></script>
+<script type="text/javascript" src="inc/admin.js"></script>
+<link href="inc/simple.css" rel="stylesheet" type="text/css" />
+<style>#stip {position:absolute;display:none;}
+#logins {display:none;position:absolute;top:20px;left:20px;}
+#logouts {display:none;position:absolute;top:20px;left:20px;}</style>
+</head>
+<body>
+<div id="logins">
+
+<table border="0" cellpadding="0" cellspacing="0">
+	<tr>
+		<td style="padding-left:20px;">
+		管理员 <input type ="text" id="adminname" style="width:200px;" />
+		</td>
+	</tr>
+	<tr>
+		<td style="padding-left:20px;">
+		密&nbsp;&nbsp;码 <input type ="password" id="adminpwd" style="width:200px;" />
+			</td>
+	</tr>
+	<tr>
+	<td>
+		<img src="img/admin_login.gif" onclick="adminLogin();" /></td>
+	</tr>
+</table>
+</div>
+<div id="logouts">
+<a href="#" onclick="compact();">压缩数据库</a><br />
+<a href="#" onclick="logout();">管理员登出</a>
+</div>
+
+<div id="serr"></div>
+<div id="stip"><div id="tit" style="margin-top:6px;"></div></div>
+</body>
+</html>
