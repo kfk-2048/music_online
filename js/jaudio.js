@@ -274,15 +274,37 @@
     },
 
 
-    highlightTrack: function()
-    {
-      var self      = this,
-          tracks    = self.$domPlaylist.children(),
-          className = "active";
-
-      tracks.removeClass(className);
-      tracks.eq(self.currentTrack).addClass(className);
+    highlightTrack: function() {
+            var self = this,
+            tracks = self.$domPlaylist.children(),
+            className = "active";
+            tracks.removeClass(className);
+            tracks.eq(self.currentTrack).addClass(className);
+            
+            // 触发当前及上下两首歌曲图片的加载
+            self.loadVisibleThumbs();
     },
+
+    // 新增：加载当前及上下两首歌曲的图片
+    loadVisibleThumbs: function() {
+            var self = this;
+            var totalTracks = self.settings.playlist.length;
+            var tracks = self.$domPlaylist.children();
+            
+            // 计算上一首和下一首的索引（处理列表循环首尾的问题）
+            var prevIndex = (self.currentTrack === 0) ? totalTracks - 1 : self.currentTrack - 1;
+            var nextIndex = (self.currentTrack === totalTracks - 1) ? 0 : self.currentTrack + 1;
+            
+            // 将这三首歌曲的图片 data-src 赋值给 src 触发下载
+            $.each([prevIndex, self.currentTrack, nextIndex], function(i, index) {
+                var $img = tracks.eq(index).find('img');
+                var dataSrc = $img.attr('data-src');
+                // 如果有 data-src 且尚未加载，则进行加载
+                if(dataSrc && !$img.attr('src')) {
+                    $img.attr('src', dataSrc);
+                }
+            });
+     },
 
     renderDetails: function()
     {
@@ -324,7 +346,7 @@
 
         template += "<div class='jAudio--playlist-item' data-track='" + file + "'>";
 
-        template += "<div class='jAudio--playlist-thumb'><img src='"+ thumb +"'></div>";
+        template += "<div class='jAudio--playlist-thumb'><img data-src='"+ thumb +"'></div>";
 
         template += "<div class='jAudio--playlist-meta-text'>";
         template += "<h4>" + trackName + "</h4>";
